@@ -1,0 +1,11 @@
+# Virtual environment
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+
+# Model artifacts (optional, keep if small)
+*.pkl
+data/*.csv
